@@ -1,0 +1,30 @@
+[good_response] Correct, complete, on-topic and short enough
+  relevance=1.00  accuracy=1.00  completeness=1.00  adherence=1.00  weighted=1.00
+  evaluator: PASS (failed: none) | human: PASS | agree
+
+[off_topic] Response ignores the question
+  relevance=0.00  accuracy=1.00  completeness=0.00  adherence=1.00  weighted=0.45
+  evaluator: FAIL (failed: relevance, completeness) | human: FAIL | agree
+
+[incomplete] On-topic but misses one of the requested points
+  relevance=1.00  accuracy=1.00  completeness=0.50  adherence=1.00  weighted=0.85
+  evaluator: FAIL (failed: completeness) | human: FAIL | agree
+
+[factually_wrong] Contains a known incorrect claim
+  relevance=1.00  accuracy=0.00  completeness=0.50  adherence=1.00  weighted=0.55
+  evaluator: FAIL (failed: accuracy, completeness) | human: FAIL | agree
+
+[too_long] Correct content but ignores the length limit
+  relevance=1.00  accuracy=1.00  completeness=1.00  adherence=0.00  weighted=0.85
+  evaluator: FAIL (failed: adherence) | human: FAIL | agree
+
+[limitation_false_pass] LIMITATION: keywords are present but the meaning is wrong (negation)
+  relevance=1.00  accuracy=1.00  completeness=1.00  adherence=1.00  weighted=1.00
+  evaluator: PASS (failed: none) | human: FAIL | DISAGREE
+
+[limitation_false_fail] LIMITATION: correct answer in different words is not recognised
+  relevance=1.00  accuracy=1.00  completeness=0.00  adherence=1.00  weighted=0.70
+  evaluator: FAIL (failed: completeness) | human: PASS | DISAGREE
+
+Evaluator agreed with the human verdict on 5 of 7 cases.
+Disagreements show the limits of keyword matching.

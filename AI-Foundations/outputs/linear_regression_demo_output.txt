@@ -1,0 +1,16 @@
+Samples: 20 total -> 16 train, 4 test
+
+Training with gradient descent:
+  epoch     1: train MSE =  445.008  (slope=8.839, intercept=1.397)
+  epoch  1000: train MSE =    1.610  (slope=6.546, intercept=33.786)
+  epoch  2000: train MSE =    1.578  (slope=6.494, intercept=34.159)
+  epoch  3000: train MSE =    1.578  (slope=6.493, intercept=34.164)
+  epoch  4000: train MSE =    1.578  (slope=6.493, intercept=34.164)
+
+Learned    : score = 6.493 * hours + 34.164
+Closed form: score = 6.493 * hours + 34.164  (sanity check)
+
+Test MSE of the model            : 0.831
+Test MSE of 'always predict mean': 272.203  (a model should beat this)
+Prediction for 2 hours of study: 47.1
+Prediction for 6 hours of study: 73.1

@@ -1,0 +1,42 @@
+[all_followed]
+  Instruction: Explain recursion in at most 40 words. Do not use the word 'function'. End with a question.
+    PASS  max_words: 28 words (limit 40)
+    PASS  must_not_include: none used
+    PASS  ends_with: response ends with 'hat make sense?'
+  Followed 3/3 constraints -> ALL FOLLOWED (as expected)
+
+[bullet_count_and_case_wrong]
+  Instruction: List exactly 3 benefits of Agile as bullet points, all in lowercase.
+    FAIL  bullet_count: 4 bullets (expected 3)
+    FAIL  all_lowercase: contains uppercase letters
+  Followed 0/2 constraints -> NOT FULLY FOLLOWED (as expected)
+
+[valid_json]
+  Instruction: Return only JSON with the keys 'name' and 'role'.
+    PASS  valid_json_with_keys: valid JSON with all keys
+  Followed 1/1 constraints -> ALL FOLLOWED (as expected)
+
+[json_with_extra_text]
+  Instruction: Return only JSON with the keys 'name' and 'role'.
+    FAIL  valid_json_with_keys: not valid JSON (extra text around it also fails)
+  Followed 0/1 constraints -> NOT FULLY FOLLOWED (as expected)
+
+[wrong_start_and_length]
+  Instruction: Write a summary in exactly 2 sentences. Start with 'Today'.
+    FAIL  starts_with: response begins with 'Our team finish'
+    FAIL  sentence_count: 3 sentences (expected 2)
+  Followed 0/2 constraints -> NOT FULLY FOLLOWED (as expected)
+
+[missing_required_terms]
+  Instruction: Describe Scrum and mention both 'sprint' and 'backlog'.
+    FAIL  must_include: missing: backlog
+  Followed 0/1 constraints -> NOT FULLY FOLLOWED (as expected)
+
+[limitation_follows_but_useless]
+  Instruction: Describe Scrum in at most 15 words and mention 'sprint' and 'backlog'.
+    PASS  max_words: 6 words (limit 15)
+    PASS  must_include: all present
+  Followed 2/2 constraints -> ALL FOLLOWED (as expected)
+  Note: LIMITATION: every constraint is satisfied, yet the response does not describe Scrum. Instruction checks do not measure quality.
+
+7/7 test cases behaved as expected.

@@ -1,0 +1,13 @@
+add task finish python practice
+add task revise prompt evaluation notes
+show tasks
+calculate 12 * 4
+calculate 10 / 0
+convert 10 km to miles
+convert 100 celsius to fahrenheit
+convert 5 km to fahrenheit
+count words in agents observe decide and act
+tell me a joke
+
+help
+bye

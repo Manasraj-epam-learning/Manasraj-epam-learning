@@ -1,0 +1,18 @@
+Loaded 40 messages -> 30 train, 10 test
+
+Naive Bayes (learned from data)
+  confusion: TP=5 FP=1 FN=0 TN=4
+  accuracy=0.90  precision=0.83  recall=1.00  f1=0.91
+Keyword rules (hand-written, not ML)
+  confusion: TP=4 FP=0 FN=1 TN=5
+  accuracy=0.90  precision=1.00  recall=0.80  f1=0.89
+
+Note: only 10 test messages, so one mistake changes the scores a lot.
+
+Words the model links most strongly to spam: now, claim, free, a, click
+
+Predictions on new messages:
+  model: spam | rules: spam | 'Claim your free prize now'
+  model: ham  | rules: ham  | 'Can you send the python notes tomorrow'
+  model: ham  | rules: spam | 'Are you free for the sprint review'
+  model: ham  | rules: ham  | ''

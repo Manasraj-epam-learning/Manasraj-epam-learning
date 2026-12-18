@@ -1,0 +1,4 @@
+train: [8, 6, 4, 1, 5, 2, 3]
+test : [7, 9, 10]
+Checks passed: no items lost, same seed gives same split.
+Invalid ratio rejected: test_ratio must be between 0 and 1

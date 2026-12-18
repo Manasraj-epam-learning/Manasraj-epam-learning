@@ -1,0 +1,12 @@
+Chess engine with hand-written evaluation rules and search
+    -> Rule-based / symbolic AI (not machine learning)
+House price prediction with linear regression
+    -> Classical machine learning
+Spam filter trained with Naive Bayes
+    -> Classical machine learning
+Image classifier using a convolutional neural network
+    -> Deep learning
+Chatbot built on a large language model
+    -> Generative AI (deep-learning based)
+Text generator using word-pair (Markov chain) statistics
+    -> Generative model (classical ML)

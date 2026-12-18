@@ -1,0 +1,9 @@
+Single run (seed=7)
+  k=1 : train accuracy=1.00  test accuracy=0.78
+  k=15: train accuracy=0.87  test accuracy=0.86
+
+Average over 20 different seeds
+  k=1 : train accuracy=1.00  test accuracy=0.75
+  k=15: train accuracy=0.84  test accuracy=0.82
+
+k=1 scores 1.00 on training data (each point is its own neighbour) but does worse on new data.

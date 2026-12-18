@@ -1,0 +1,71 @@
+[
+  {
+    "id": "all_followed",
+    "instruction": "Explain recursion in at most 40 words. Do not use the word 'function'. End with a question.",
+    "response": "Recursion is when a problem is solved by breaking it into smaller copies of the same problem until a simple base case is reached. Does that make sense?",
+    "constraints": [
+      {"type": "max_words", "value": 40},
+      {"type": "must_not_include", "value": ["function"]},
+      {"type": "ends_with", "value": "?"}
+    ],
+    "expected_all_followed": true
+  },
+  {
+    "id": "bullet_count_and_case_wrong",
+    "instruction": "List exactly 3 benefits of Agile as bullet points, all in lowercase.",
+    "response": "- faster feedback\n- Better teamwork\n- flexible planning\n- happier customers",
+    "constraints": [
+      {"type": "bullet_count", "value": 3},
+      {"type": "all_lowercase", "value": true}
+    ],
+    "expected_all_followed": false
+  },
+  {
+    "id": "valid_json",
+    "instruction": "Return only JSON with the keys 'name' and 'role'.",
+    "response": "{\"name\": \"Asha\", \"role\": \"Developer\"}",
+    "constraints": [
+      {"type": "valid_json_with_keys", "value": ["name", "role"]}
+    ],
+    "expected_all_followed": true
+  },
+  {
+    "id": "json_with_extra_text",
+    "instruction": "Return only JSON with the keys 'name' and 'role'.",
+    "response": "Sure! Here is the JSON: {\"name\": \"Asha\", \"role\": \"Developer\"}",
+    "constraints": [
+      {"type": "valid_json_with_keys", "value": ["name", "role"]}
+    ],
+    "expected_all_followed": false
+  },
+  {
+    "id": "wrong_start_and_length",
+    "instruction": "Write a summary in exactly 2 sentences. Start with 'Today'.",
+    "response": "Our team finished the sprint. We will demo it on Friday. Then we plan the next sprint.",
+    "constraints": [
+      {"type": "starts_with", "value": "Today"},
+      {"type": "sentence_count", "value": 2}
+    ],
+    "expected_all_followed": false
+  },
+  {
+    "id": "missing_required_terms",
+    "instruction": "Describe Scrum and mention both 'sprint' and 'backlog'.",
+    "response": "Scrum is a framework where a team delivers software step by step in a short sprint.",
+    "constraints": [
+      {"type": "must_include", "value": ["sprint", "backlog"]}
+    ],
+    "expected_all_followed": false
+  },
+  {
+    "id": "limitation_follows_but_useless",
+    "instruction": "Describe Scrum in at most 15 words and mention 'sprint' and 'backlog'.",
+    "response": "Sprint backlog sprint backlog sprint backlog.",
+    "constraints": [
+      {"type": "max_words", "value": 15},
+      {"type": "must_include", "value": ["sprint", "backlog"]}
+    ],
+    "expected_all_followed": true,
+    "note": "LIMITATION: every constraint is satisfied, yet the response does not describe Scrum. Instruction checks do not measure quality."
+  }
+]

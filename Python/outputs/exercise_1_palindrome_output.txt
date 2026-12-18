@@ -1,0 +1,5 @@
+'level'                             -> True
+'A man, a plan, a canal: Panama'    -> True
+'python'                            -> False
+''                                  -> True
+All tests passed.

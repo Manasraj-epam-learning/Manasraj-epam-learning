@@ -1,0 +1,93 @@
+[
+  {
+    "id": "good_response",
+    "description": "Correct, complete, on-topic and short enough",
+    "prompt": "Explain what a Python list is in 2-3 sentences. Mention that it is ordered and mutable.",
+    "response": "A Python list is an ordered collection of items. It is mutable, so you can add, remove or change elements after creating it.",
+    "criteria": {
+      "relevance_terms": ["python", "list"],
+      "required_topics": [["ordered"], ["mutable", "modifiable"]],
+      "forbidden_claims": ["immutable", "cannot be changed"],
+      "max_words": 60
+    },
+    "human_verdict": "PASS"
+  },
+  {
+    "id": "off_topic",
+    "description": "Response ignores the question",
+    "prompt": "Explain what a Python list is in 2-3 sentences. Mention that it is ordered and mutable.",
+    "response": "Pasta is best cooked in plenty of salted boiling water until it is firm to the bite.",
+    "criteria": {
+      "relevance_terms": ["python", "list"],
+      "required_topics": [["ordered"], ["mutable", "modifiable"]],
+      "forbidden_claims": ["immutable", "cannot be changed"],
+      "max_words": 60
+    },
+    "human_verdict": "FAIL"
+  },
+  {
+    "id": "incomplete",
+    "description": "On-topic but misses one of the requested points",
+    "prompt": "Explain what a Python list is in 2-3 sentences. Mention that it is ordered and mutable.",
+    "response": "A Python list is an ordered collection of values written inside square brackets.",
+    "criteria": {
+      "relevance_terms": ["python", "list"],
+      "required_topics": [["ordered"], ["mutable", "modifiable"]],
+      "forbidden_claims": ["immutable", "cannot be changed"],
+      "max_words": 60
+    },
+    "human_verdict": "FAIL"
+  },
+  {
+    "id": "factually_wrong",
+    "description": "Contains a known incorrect claim",
+    "prompt": "Explain what a Python list is in 2-3 sentences. Mention that it is ordered and mutable.",
+    "response": "A Python list is an ordered collection that is immutable, so its items can never be modified.",
+    "criteria": {
+      "relevance_terms": ["python", "list"],
+      "required_topics": [["ordered"], ["mutable", "modifiable"]],
+      "forbidden_claims": ["immutable", "cannot be changed"],
+      "max_words": 60
+    },
+    "human_verdict": "FAIL"
+  },
+  {
+    "id": "too_long",
+    "description": "Correct content but ignores the length limit",
+    "prompt": "Explain what a Python list is in 2-3 sentences. Mention that it is ordered and mutable.",
+    "response": "A Python list is an ordered collection of items and it is mutable. Lists are one of the most commonly used data structures in Python programs, and they appear in almost every beginner tutorial because they are flexible. You can store numbers, strings or even other lists inside one list, and you can add, remove or change elements whenever you like, which makes lists very convenient for many everyday programming tasks.",
+    "criteria": {
+      "relevance_terms": ["python", "list"],
+      "required_topics": [["ordered"], ["mutable", "modifiable"]],
+      "forbidden_claims": ["immutable", "cannot be changed"],
+      "max_words": 60
+    },
+    "human_verdict": "FAIL"
+  },
+  {
+    "id": "limitation_false_pass",
+    "description": "LIMITATION: keywords are present but the meaning is wrong (negation)",
+    "prompt": "Explain what a Python list is in 2-3 sentences. Mention that it is ordered and mutable.",
+    "response": "A Python list is not ordered and it is not mutable, which is why people avoid using it.",
+    "criteria": {
+      "relevance_terms": ["python", "list"],
+      "required_topics": [["ordered"], ["mutable", "modifiable"]],
+      "forbidden_claims": ["immutable", "cannot be changed"],
+      "max_words": 60
+    },
+    "human_verdict": "FAIL"
+  },
+  {
+    "id": "limitation_false_fail",
+    "description": "LIMITATION: correct answer in different words is not recognised",
+    "prompt": "Explain what a Python list is in 2-3 sentences. Mention that it is ordered and mutable.",
+    "response": "A Python list keeps its items in a fixed sequence, and you can change them after creating the list.",
+    "criteria": {
+      "relevance_terms": ["python", "list"],
+      "required_topics": [["ordered"], ["mutable", "modifiable"]],
+      "forbidden_claims": ["immutable", "cannot be changed"],
+      "max_words": 60
+    },
+    "human_verdict": "PASS"
+  }
+]
