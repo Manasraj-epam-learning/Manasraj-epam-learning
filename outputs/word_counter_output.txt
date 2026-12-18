@@ -1,4 +1,0 @@
-Total words : 11
-Unique words: 8
-Top 3       : [('python', 3), ('is', 2), ('and', 1)]
-Empty text  : {}

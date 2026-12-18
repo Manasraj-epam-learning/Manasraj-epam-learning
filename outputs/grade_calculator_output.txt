@@ -1,4 +1,0 @@
-[88, 92, 79, 95] -> {'average': 88.5, 'highest': 95, 'lowest': 79, 'grade': 'B'}
-[55, 62, 48] -> {'average': 55.0, 'highest': 62, 'lowest': 48, 'grade': 'D'}
-[] -> Error: marks list is empty
-[80, 105] -> Error: every mark must be between 0 and 100

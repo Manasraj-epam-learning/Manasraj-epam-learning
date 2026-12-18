@@ -1,4 +1,0 @@
-1. Meera  91.3
-2. Riya   82.7
-3. Karan  64.3
-Error: "student 'Zoya' not found"
