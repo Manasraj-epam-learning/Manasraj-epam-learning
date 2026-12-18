@@ -1,0 +1,6 @@
+'12 + 8'   = 20
+'10 / 4'   = 2.5
+'7 / 0'    -> Error: cannot divide by zero
+'5 ^ 2'    -> Error: unsupported operator '^'
+'abc * 3'  -> Error: could not convert string to float: 'abc'
+'1 +'      -> Error: use the format: <number> <operator> <number>

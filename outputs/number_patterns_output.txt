@@ -1,0 +1,15 @@
+7 x  1 = 7
+7 x  2 = 14
+7 x  3 = 21
+7 x  4 = 28
+7 x  5 = 35
+
+*
+**
+***
+****
+
+Sum of digits of 1234 = 10
+Sum of digits of 9 = 9
+Sum of digits of 0 = 0
+Sum of digits of -507 = 12
